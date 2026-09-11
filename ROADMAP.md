@@ -14,7 +14,7 @@ Mismos milestones, mismos comandos, mismas señales de par que sus hermanos.
 | M5c | **Snapshot byte-idéntico**: el `.json` de Javolge en step 17 tiene el MISMO SHA-256 que el de Rustbolge | `29372AAD…FE4` | OK |
 | M6 | Cross-validación contra Oracle | acuerdo exacto | OK |
 | M7 | 6º backend en `malbolge-differential` (kind `javolge-cli`, vía classpath) | hello CONSISTENT, EOF: halt 128 steps idéntico | OK 2026-09-11 |
-| M8 | Repo git + push público | `gh repo create` | PENDIENTE |
+| M8 | Repo git + push público | `gh repo create` | github.com/DannyBaanks/Javolge (`6a82103`) | OK 2026-09-11 |
 
 ## M6 / M5c — evidencia
 
