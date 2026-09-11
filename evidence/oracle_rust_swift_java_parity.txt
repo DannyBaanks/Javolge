@@ -1,0 +1,9 @@
+﻿stamp: 2026-09-11
+four-way parity on Antivirusbolge/corpus/benign/hello_classic.mal
+
+ORACLE     : Hello, world. 48 steps halt_opcode  a=19758 c=85 d=63
+RUSTBOLGE  : Hello, world. 48 steps VInstruction a=19758 c=85 d=63
+SWIFTBOLGE : Hello, world. 48 steps vInstruction a=19758 c=85 d=63
+JAVOLGE    : Hello, world. 48 steps VInstruction a=19758 c=85 d=63
+RESULT     : EXACT 4-WAY AGREEMENT
+cross-language: javolge step-17 snapshot SHA-256 == rustbolge step-17 snapshot (29372AAD12CAA5AFD340328D6C9AFB51408A3A60A477BDA94A671A0DD79A2FE4)
